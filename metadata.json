@@ -1,0 +1,6 @@
+{
+  "name": "AI Personal Fitness Coach",
+  "description": "Full-stack virtual AI fitness assistant with personalized workout and nutrition planning, progress tracking, ML recommendation, and conversational AI coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
